@@ -7,7 +7,6 @@ Next up
 - Re-run: npm run lint to confirm the Windows tseslint parser fix.
 - Normalize line endings to LF if you see CRLF noise: • git add --renormalize . • npm run lint:fix • commit the normalization
 - Verify lint includes /playground and excludes only generated output.
-- To enable cloud backups, set the RCLONE_CONFIG repo secret (see Setup Rclone Action). If you don’t want backups, delete .github/workflows/sync.yml.
 
 Completed (recent)
 
